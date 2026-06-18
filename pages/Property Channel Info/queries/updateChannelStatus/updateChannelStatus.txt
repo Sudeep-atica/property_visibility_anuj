@@ -1,0 +1,6 @@
+{
+	"propertyId":{{selectProperty.selectedOptionValue}},
+	"channelName":{{channelTable.triggeredRow.channelName}},
+	"channelStatus":{{channelTable.triggeredRow.status}},
+	"updatedBy":{{appsmith.user.email}}
+}

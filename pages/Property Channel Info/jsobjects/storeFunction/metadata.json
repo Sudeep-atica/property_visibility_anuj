@@ -1,0 +1,40 @@
+{
+  "gitSyncId": "6a33c7ff44cb1b64a84ffca2_c1d31a3f-b3b8-4b3e-9a06-8def57eb67db",
+  "id": "Property Channel Info_storeFunction",
+  "unpublishedCollection": {
+    "name": "storeFunction",
+    "pageId": "Property Channel Info",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "baseURL",
+        "value": "storeFunction.baseURLProd"
+      },
+      {
+        "name": "baseURLStage",
+        "value": "'https://test-api.aticastays.com'"
+      },
+      {
+        "name": "baseURLProd",
+        "value": "'https://api.aticastays.com'"
+      },
+      {
+        "name": "baseURLLocal",
+        "value": "'https://4940-103-124-140-139.ngrok-free.app'"
+      },
+      {
+        "name": "xTokenStage",
+        "value": "'2c9331fd-14d0-4ace-a848-5297e3d46851'"
+      },
+      {
+        "name": "xTokenProd",
+        "value": "'1a5283ea-14fa-4222-b6db-04149aec9681'"
+      },
+      {
+        "name": "xToken",
+        "value": "storeFunction.xTokenProd"
+      }
+    ]
+  }
+}
